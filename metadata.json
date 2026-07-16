@@ -1,0 +1,5 @@
+{
+  "name": "Remix: SRT Maker Pro",
+  "description": "An AI-powered application to generate subtitles, scripts, B-roll images, and voiceovers from video/audio files with multi-language support.",
+  "requestFramePermissions": []
+}
